@@ -1,0 +1,17 @@
+morfo,medida,desde_cm,talla
+M,pecho,0,M40
+M,pecho,46.9,M55
+M,pecho,62.9,M72
+M,pecho,81.5,M92
+O,pecho,0,O40
+O,pecho,49.0,O60
+O,pecho,69.3,O80
+O,pecho,89.4,O100
+E,pecho,0,E35
+E,pecho,39.7,E45
+E,pecho,49.7,E55
+E,pecho,64.1,E75
+C,lomo,0,C27
+C,lomo,29.8,C33
+C,lomo,40.6,C50
+C,lomo,54.8,C60

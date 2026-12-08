@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "patronista",
+  "model": "deepseek/deepseek-v4-pro",
+  "mcp": {
+    "servers": {
+      "cadcraft": {
+        "type": "local",
+        "command": ["C:\\Program Files\\ArtCraft\\CADCraft\\cadcraft-cli.exe", "mcp"]
+      }
+    }
+  },
+  "permissions": [
+    // Bloquea CADCraft para todos los agentes; solo patronista.md lo habilita
+    { "action": "cadcraft_*", "resource": "*", "effect": "deny" }
+  ],
+  "agents": {
+    "compaction": {
+      "model": "opencode/deepseek-v4.1-flash-free"
+    },
+    "patronista": {
+      "permissions": [
+        // Solicita confirmación para modificar patrones originales y fichas técnicas
+        { "action": "edit", "resource": "patrones-dxf/**", "effect": "ask" },
+        { "action": "edit", "resource": "patrones-dxf/modificados/**", "effect": "allow" },
+        { "action": "edit", "resource": "fichas-tecnicas/**", "effect": "ask" }
+      ]
+    }
+  }
+}

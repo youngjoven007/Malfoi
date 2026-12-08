@@ -1,0 +1,17 @@
+# OS / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Python (scripts/reportes)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporales / Office
+*.tmp
+*.bak
+~$*
