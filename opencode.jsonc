@@ -2,6 +2,9 @@
   "$schema": "https://opencode.ai/config.json",
   "permissions": [
     // Pide permiso antes de leer, editar o ejecutar comandos fuera de KulpemX/
-    { "action": "external_directory", "resource": "*", "effect": "ask" }
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    // Permite ejecutar acciones dentro del temp de opencode
+    { "action": "external_directory", "resource": "C:/Users/diego caceres/AppData/Local/Temp/opencode/*",  "effect": "allow" },
+    { "action": "external_directory", "resource": "C:/Users/diego caceres/AppData/Local/Temp/opencode/**", "effect": "allow" }
   ]
 }

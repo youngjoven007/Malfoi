@@ -1,7 +1,7 @@
 ---
 description: Analista de datos y morfometría canina; procesa datasets CSV con Python para agrupar morfotipos, ajustar tablas de tallas bivariadas y calcular áreas o estimaciones técnicas
 mode: subagent
-model: deepseek/deepseek-v4-pro
+model: deepseek/deepseek-flash
 color: "#3b82f6"
 permissions:
   - action: cadcraft_*
