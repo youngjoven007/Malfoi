@@ -10,8 +10,8 @@ import numpy as np
 import os
 import unicodedata
 
-BASE = r'C:\Users\diego caceres\Desktop\Ing. Andrés Salas Albornoz\Agent\KulpemX\base-marca\morfos\medidas.csv'
-OUT_DIR = r'C:\Users\diego caceres\Desktop\Ing. Andrés Salas Albornoz\Agent\KulpemX\01-diseno-patronaje\reportes'
+BASE = r'../base-marca/morfos/medidas.csv'
+OUT_DIR = r'reportes'
 
 def sin_acentos(s):
     return unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode('ascii')

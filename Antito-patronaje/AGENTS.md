@@ -1,4 +1,4 @@
-# Área de Diseño y Patronaje — Kulpem
+# Área de Diseño y Patronaje - Kulpem
 
 Responde siempre en español.
 

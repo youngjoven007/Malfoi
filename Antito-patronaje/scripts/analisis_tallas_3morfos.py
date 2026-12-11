@@ -7,7 +7,7 @@ agregadas por morfotipo + análisis de variantes anchas. No modifica base-marca.
 import pandas as pd
 import numpy as np
 
-SRC = r'C:\Users\diego caceres\Desktop\Ing. Andrés Salas Albornoz\Agent\KulpemX\base-marca\morfos\medidas.csv'
+SRC = r'../base-marca/morfos/medidas.csv'
 df = pd.read_csv(SRC, sep=';', decimal=',')
 df.columns = [c.strip() for c in df.columns]
 df['morfo'] = df['Morfotipo (Somatipo-disformia)'].str.strip()
